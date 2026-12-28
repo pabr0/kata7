@@ -5,7 +5,8 @@ target/
 .kotlin
 *.class
 *.jar
-/out
+out/
+target/
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
